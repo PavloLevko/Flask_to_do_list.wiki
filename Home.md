@@ -1,5 +1,7 @@
 Welcome to the Flask_to_do_list wiki!
-<img width="1440" alt="Знімок екрана 2024-11-22 о 11 05 19" src="https://github.com/user-attachments/assets/084ec84c-0120-4093-afc0-50da61d85fc8">
+![0-02-05-3868c6ebd73a35a28a37f4365f0f4ac22cd636cba3349e8ed467b3c7bbd73371_263ee5d24dd](https://github.com/user-attachments/assets/54dc65b8-3f03-4840-8250-9985c7b1e9b4)
+
+
 
 Todo List Flask Python
 
